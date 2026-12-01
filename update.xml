@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-  <version>8.0.1522.0</version>
-  <url>https://github.com/st4554/WUD/releases/download/v8.0.1522.0/WUD800B1522Setup-x64.exe</url>
-  <changelog>https://github.com/st4554/WUD/releases/tag/v8.0.1522.0</changelog>
+  <version>8.0.1550.0</version>
+  <url>https://github.com/st4554/WUD/releases/download/v8.0.1550.0/WUD800B1550Setup-x64.exe</url>
+  <changelog>https://github.com/st4554/WUD/releases/tag/v8.0.1550.0</changelog>
   <mandatory>true</mandatory>
 </item>
