@@ -1,0 +1,15 @@
+What's in these update lists:-
+
+December 9th 2026
+
+Windows 10 v22H2 ESU
+
+KB5136493 has been replaced by KB5134642 (LCU)
+
+KB5127689 has been replaced by KB5137285 (NETFX 3.5 and 4.8.1)
+
+KB5131095 has been replaced by KB5134648 (SafeOS)
+
+KB5126029 has not been superseded (Setup DU)
+
+KB5011048 has been updated to v10.0.9366.2 (NETFX 4.8.1)

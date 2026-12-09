@@ -1,0 +1,19 @@
+What's in these update lists:-
+
+December 8th 2026
+
+Windows 11 v26H1
+
+KB5132059 has been replaced by KB5135564 (LCU)
+
+KB5127653 has been replaced by KB5132265 (LCU Preview)
+
+KB5137005 has been replaced by KB5137297 (NETFX 4.8.1)
+
+KB5134999 has been added (OOBE)
+
+KB5137610 has been added (WU)
+
+KB5132805 has been replaced by KB5135567 (SafeOS)
+
+KB5129651 has been replaced by KB5135185 (Setup DU)
