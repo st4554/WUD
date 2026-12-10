@@ -1,10 +1,10 @@
 What's in these update lists:-
 
-December 8th 2026
+December 10th 2026
 
 Windows 11 v25H2 and v26H2
 
-KB5132061 has been replaced by KB5135566 (LCU)
+KB5135566 has been replaced by KB5143579 (LCU)
 
 KB5127936 has been replaced by KB5132057 (LCU Preview)
 

@@ -1,10 +1,10 @@
 What's in these update lists:-
 
-December 9th 2026
+December 10th 2026
 
 Windows 10 v22H2 ESU
 
-KB5136493 has been replaced by KB5134642 (LCU)
+KB5134642 has been replaced by KB5143583 (LCU)
 
 KB5127689 has been replaced by KB5137285 (NETFX 3.5 and 4.8.1)
 
