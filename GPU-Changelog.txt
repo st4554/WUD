@@ -1,6 +1,6 @@
 What's in this GPU Drivers update list:-
 
-December 11th 2026
+December 16th 2026
 
 NVIDIA: v621.47 - RTX Spark N1X (ARM64 Only)
 
@@ -8,7 +8,7 @@ NVIDIA: v621.47 - Both Desktop and Notebook versions
 
 NVIDIA: v582.78 - Both Desktop and Notebook versions
 
-AMD: v26.11.2 - For the latest AMD GPU's
+AMD: v26.12.1 - For the latest AMD GPU's. Both Web and Full versions
 
 Intel: v32.0.101.9261 - For Intel Arc Graphics only
 
